@@ -16,3 +16,6 @@ Send the acting user's id in the `X-User-Id` header.
 
 ## Tests
 `php vendor/bin/phpunit`. The bootstrap rebuilds `var/data_test.db` from the migrations.
+
+## Python app
+`python-library/` is a separate small Python app with its own README and tests.
